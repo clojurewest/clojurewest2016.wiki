@@ -1,3 +1,4 @@
 If you have an idea for a talk you would like to see someone give at [Clojure/west](http://clojurewest.org), please list it here! Speakers should feel free to draw from this list of topics. Feel free to add your support to existing topics by bumping the "interested" counter. Contact events@cognitect.com with any questions.
 
 * Real world core.async (1 interested)
+* Domain-driven design in an FP language (1 interested)

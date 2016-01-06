@@ -3,3 +3,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Real world core.async (2 interested)
 * Domain-driven design in an FP language (1 interested)
 * Data visualization (similar to Mathbox, for example) (1 interested)
+* Vector & Matrix processing with core.matrix (1 interested)

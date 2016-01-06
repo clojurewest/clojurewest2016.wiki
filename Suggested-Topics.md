@@ -6,3 +6,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Vector & Matrix processing with core.matrix (1 interested)
 * Bitcoin/Cryptocurrency (1 interested)
 * Alda, a music programming language for musicians (1 interested)
+* Overtone & Shadertone (1 interested)

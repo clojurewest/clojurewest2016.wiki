@@ -6,5 +6,5 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Vector & Matrix processing with core.matrix (2 interested)
 * Bitcoin/Cryptocurrency (3 interested)
 * Alda, a music programming language for musicians (2 interested)
-* Overtone & Shadertone (2 interested)
-* ClojureScript & WebGL/WebVR/A-Frame (1 interested)
+* Overtone & Shadertone (3 interested)
+* ClojureScript & WebGL/WebVR/A-Frame (2 interested)

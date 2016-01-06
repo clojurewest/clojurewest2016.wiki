@@ -1,10 +1,10 @@
 If you have an idea for a talk you would like to see someone give at [Clojure/west](http://clojurewest.org), please list it here! Speakers should feel free to draw from this list of topics. Feel free to add your support to existing topics by bumping the "interested" counter. Contact events@cognitect.com with any questions.
 
-* Real world core.async (3 interested)
+* Real world core.async (4 interested)
 * Domain-driven design in an FP language (1 interested)
-* Data visualization (similar to Mathbox, for example) (1 interested)
+* Data visualization (similar to Mathbox, for example) (2 interested)
 * Vector & Matrix processing with core.matrix (2 interested)
-* Bitcoin/Cryptocurrency (2 interested)
-* Alda, a music programming language for musicians (1 interested)
-* Overtone & Shadertone (1 interested)
+* Bitcoin/Cryptocurrency (3 interested)
+* Alda, a music programming language for musicians (2 interested)
+* Overtone & Shadertone (2 interested)
 * ClojureScript & WebGL/WebVR/A-Frame (1 interested)

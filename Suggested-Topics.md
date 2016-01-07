@@ -8,3 +8,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Alda, a music programming language for musicians (2 interested)
 * Overtone & Shadertone (3 interested)
 * ClojureScript & WebGL/WebVR/A-Frame (2 interested)
+* Defrecord/Deftype in Clj and Cljs (1 interested)

@@ -10,4 +10,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Overtone & Shadertone (3 interested)
 * ClojureScript & WebGL/WebVR/A-Frame (2 interested)
 * Defrecord/Deftype in Clj and Cljs (2 interested)
-* ClojureScript + ReactNative (2 interested)
+* ClojureScript + ReactNative (3 interested)

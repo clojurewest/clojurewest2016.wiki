@@ -2,7 +2,7 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 
 * Real world core.async (4 interested)
 * Domain-driven design in an FP language (1 interested)
-* Polygon Mesh Processing for 3D Printing (1 interested)
+* Polygon Mesh Modeling for 3D Printing (1 interested)
 * Data visualization (similar to Mathbox, for example) (2 interested)
 * Vector & Matrix processing with core.matrix (2 interested)
 * Bitcoin/Cryptocurrency (3 interested)

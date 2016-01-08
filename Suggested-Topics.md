@@ -5,11 +5,11 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Polygon Mesh Modeling for 3D Printing (1 interested)
 * Data visualization (similar to Mathbox, for example) (2 interested)
 * Vector & Matrix processing with core.matrix (2 interested)
-* Bitcoin/Cryptocurrency (3 interested)
+* Bitcoin/Cryptocurrency (4 interested)
 * Alda, a music programming language for musicians (2 interested)
 * Overtone & Shadertone (3 interested)
 * ClojureScript & WebGL/WebVR/A-Frame (2 interested)
 * Defrecord/Deftype in Clj and Cljs (2 interested)
-* ClojureScript + ReactNative (3 interested)
+* ClojureScript + ReactNative (4 interested)
 * Clojurescript libs + Javascript
-* Clara rules and rule based systems
+* Clara rules and rule based systems (2 interested)

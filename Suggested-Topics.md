@@ -11,3 +11,5 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * ClojureScript & WebGL/WebVR/A-Frame (2 interested)
 * Defrecord/Deftype in Clj and Cljs (2 interested)
 * ClojureScript + ReactNative (3 interested)
+* Clojurescript libs + Javascript
+* Clara rules and rule based systems

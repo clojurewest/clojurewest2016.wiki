@@ -13,3 +13,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * ClojureScript + ReactNative (5 interested)
 * Clojurescript libs + Javascript
 * Clara rules and rule based systems (2 interested)
+* Growing & Supporting the Online Clojure Community (IRC, Slack and Beyond) (1 interested)

@@ -2,13 +2,13 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 
 * Real world core.async (6 interested)
 * Domain-driven design in an FP language (3 interested)
-* Polygon Mesh Modeling for 3D Printing (1 interested)
-* Data visualization (similar to Mathbox, for example) (3 interested)
-* Vector & Matrix processing with core.matrix (2 interested)
+* Polygon Mesh Modeling for 3D Printing (2 interested)
+* Data visualization (similar to Mathbox, for example) (4 interested)
+* Vector & Matrix processing with core.matrix (3 interested)
 * Bitcoin/Cryptocurrency (5 interested)
 * Alda, a music programming language for musicians (2 interested)
 * Overtone & Shadertone (4 interested)
-* ClojureScript & WebGL/WebVR/A-Frame (2 interested)
+* ClojureScript & WebGL/WebVR/A-Frame (3 interested)
 * Defrecord/Deftype in Clj and Cljs (3 interested)
 * ClojureScript + ReactNative (6 interested)
 * Clojurescript libs + Javascript

@@ -15,3 +15,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Clara rules and rule based systems (3 interested)
 * Growing & Supporting the Online Clojure Community (IRC, Slack and Beyond) (2 interested)
 * Clojure in coding competitions / competitive clojure (1 interested)
+* [Slackpocalypse](https://hackpad.com/Slackpocalypse-GRIaf1RgP5D) (1 interested)

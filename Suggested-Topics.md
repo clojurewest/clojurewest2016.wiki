@@ -6,7 +6,7 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Data visualization (similar to Mathbox, for example) (5 interested)
 * Vector & Matrix processing with core.matrix (4 interested)
 * Bitcoin/Cryptocurrency (6 interested)
-* Alda, a music programming language for musicians (3 interested)
+* [Alda, a music programming language for musicians](https://github.com/alda-lang/alda) (3 interested)
 * Overtone & Shadertone (5 interested)
 * ClojureScript & WebGL/WebVR/A-Frame (3 interested)
 * Defrecord/Deftype in Clj and Cljs (4 interested)

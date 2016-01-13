@@ -5,7 +5,7 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * [Polygon Mesh Modeling for 3D Printing & Virtual Reality](https://github.com/pkobrien/cad) (2 interested)
 * Data visualization (similar to Mathbox, for example) (5 interested)
 * Vector & Matrix processing with core.matrix (4 interested)
-* Bitcoin/Cryptocurrency (6 interested)
+* Bitcoin/Cryptocurrency (7, bumped bitcoin interested)
 * [Alda, a music programming language for musicians](https://github.com/alda-lang/alda) (3 interested)
 * Overtone & Shadertone (5 interested)
 * ClojureScript & WebGL/WebVR/A-Frame (3 interested)
@@ -19,4 +19,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * [Braid](https://github.com/braidchat/braid) (1 interested)
 * [Reagent](http://reagent-project.github.io/) (1 interested)
 * [Re-Frame](https://github.com/Day8/re-frame) (1 interested)
-
+* Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (1 interested)  

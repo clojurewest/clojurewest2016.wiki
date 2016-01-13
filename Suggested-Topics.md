@@ -17,4 +17,6 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Clojure in coding competitions / competitive clojure (1 interested)
 * [Slackpocalypse](https://hackpad.com/Slackpocalypse-GRIaf1RgP5D) (1 interested)
 * [Braid](https://github.com/braidchat/braid) (1 interested)
+* [Reagent](http://reagent-project.github.io/) (1 interested)
+* [Re-Frame](https://github.com/Day8/re-frame) (1 interested)
 

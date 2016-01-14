@@ -19,4 +19,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * [Braid](https://github.com/braidchat/braid) (1 interested)
 * [Reagent](http://reagent-project.github.io/) (1 interested)
 * [Re-Frame](https://github.com/Day8/re-frame) (1 interested)
-* Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (1 interested)  
+* Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (2 interested)  

@@ -22,4 +22,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (3 interested)
 * Destructuring - From Soup to Nuts and Everything You Were Afraid To Ask (3 interested)
 * [Hoplon, a ClojureScript Web Framework](https://hoplon.io/) (2 interested)
-* History of LISP, variants on it, how it is so powerful yet simple (2 interested)
+* History of LISP, variants on it, how it is so powerful yet simple (3 interested)

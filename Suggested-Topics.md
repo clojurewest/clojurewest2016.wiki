@@ -16,7 +16,7 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Growing & Supporting the Online Clojure Community (IRC, Slack and Beyond) (2 interested)
 * Clojure in coding competitions / competitive clojure (1 interested)
 * [Slackpocalypse - the end is nigh](https://hackpad.com/Slackpocalypse-GRIaf1RgP5D) (1 interested)
-* [Braid: a group chat application designed to promote productive conversations. Not another IRC-clone.](https://github.com/braidchat/braid) (1 interested)
+* [Braid, a group chat app designed to promote productive conversations. Not another IRC-clone.](https://github.com/braidchat/braid) (1 interested)
 * [Reagent](http://reagent-project.github.io/) (2 interested)
 * [Re-Frame](https://github.com/Day8/re-frame) (2 interested)
 * Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (3 interested)

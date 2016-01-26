@@ -23,4 +23,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * Destructuring - From Soup to Nuts and Everything You Were Afraid To Ask (3 interested)
 * [Hoplon, a ClojureScript Web Framework](https://hoplon.io/) (3 interested)
 * History of LISP, variants on it, how it is so powerful yet simple (4 interested)
-* [spec-tacular](https://github.com/SparkFund/spec-tacular), an open source DSL for interacting with Datomic, developed by [Spark Fund](https://www.sparkfund.co/)
+* [spec-tacular](https://github.com/SparkFund/spec-tacular), an open source DSL for interacting with Datomic, developed by [Spark Fund](https://www.sparkfund.co/) (1 interested)

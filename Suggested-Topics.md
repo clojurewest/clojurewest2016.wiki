@@ -1,7 +1,7 @@
 If you have an idea for a talk you would like to see someone give at [Clojure/west](http://clojurewest.org), please list it here! Speakers should feel free to draw from this list of topics. Feel free to add your support to existing topics by bumping the "interested" counter. Contact events@cognitect.com with any questions.
 
-* Real world core.async (10 interested)
-* Domain-driven design in an FP language (7 interested)
+* Real world core.async (11 interested)
+* Domain-driven design in an FP language (8 interested)
 * [Polygon Mesh Modeling for 3D Printing & Virtual Reality](https://github.com/pkobrien/cad) (2 interested)
 * Data visualization (similar to Mathbox, for example) (5 interested)
 * Vector & Matrix processing with core.matrix (4 interested)
@@ -19,7 +19,7 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * [Braid, group chat that promotes productive conversations. Not another IRC-clone.](https://github.com/braidchat/braid) (1 interested)
 * [Reagent](http://reagent-project.github.io/) (4 interested)
 * [Re-Frame](https://github.com/Day8/re-frame) (4 interested)
-* Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (4 interested)
+* Working Clojure/Datomic in the wild - stories from practitioners in education, science, medicine, media, etc (5 interested)
 * Destructuring - From Soup to Nuts and Everything You Were Afraid To Ask (3 interested)
 * [Hoplon, a ClojureScript Web Framework](https://hoplon.io/) (2 interested)
 * History of LISP, variants on it, how it is so powerful yet simple (3 interested)

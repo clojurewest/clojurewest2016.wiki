@@ -1,0 +1,16 @@
+This wiki page is for suggestions for Clojure/West 2016 "Unsessions". Unsessions give you the opportunity to propose your own topics and find others with similar interests. We'll have several rooms available at the conference hotel on the night of Friday, April 15th.
+
+* When: Friday April 15th, 7-10 pm (1 hour slots)
+* Where: Seattle Marriott Waterfront
+* Equipment: A projector and screen will be available in most rooms - we will finalize this as we get closer
+
+Please copy this template for adding suggestions:
+
+---
+<a name="anchor"/>
+## Template
+
+* **Hosted by:** @twitter
+* **Description:** Say useful things here
+* **Interest:** leave this blank for people to add their support 
+

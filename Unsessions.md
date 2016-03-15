@@ -8,7 +8,7 @@ Please copy this template for adding suggestions:
 
 ---
 <a name="anchor"/>
-## Template
+## StateCharts
 
 * **Hosted by:** @twitter
 * **Description:** Say useful things here

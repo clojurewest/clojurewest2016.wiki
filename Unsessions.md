@@ -14,8 +14,8 @@ Please copy this template for adding suggestions:
 * **Description:** Say useful things here
 * **Interest:** leave this blank for people to add their support 
 
-<a name="angular-to-cljs"/>
-## Angular->CLJS
+<a name="angular-to-reagent"/>
+## Angular to Reagent
 
 * **Hosted by:** @natewildermuth
 * **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group last Feb. Slides: http://slides.com/wildermuthn/angular-to-cljs

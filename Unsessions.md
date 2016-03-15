@@ -21,3 +21,8 @@ Please copy this template for adding suggestions:
 * **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group last Feb. Recording: http://livestream.com/intentmedia/events/4832631, Slides: http://slides.com/wildermuthn/angular-to-cljs
 * **Interest:**
 
+## The Untangled Web Framework
+
+* **Hosted by:** @tony.kay (Clojurian's slack, not twitter)
+* **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://github.com/untangled-web/untangled
+* **Interest:**

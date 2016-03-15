@@ -19,7 +19,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @natewildermuth
 * **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group last Feb. Recording: http://livestream.com/intentmedia/events/4832631, Slides: http://slides.com/wildermuthn/angular-to-cljs
-* **Interest:**
+* **Interest:** @seancorfield
 
 ## The Untangled Web Framework
 

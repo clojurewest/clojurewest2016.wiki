@@ -34,3 +34,11 @@ Please copy this template for adding suggestions:
 * **Hosted by:** @nodename
 * **Description:** Statecharts! The control layer of your app may reach a point where its expression in code becomes tangled in flags and conditionals. As Clojuristes we know that functions are good but data is greater. Statecharts extend the notion of finite-state machines with abstraction, concurrency, and communication to facilitate a legible pure-data, declarative, executable specification of events and their handlers that can accompany you through all phases of development, from design through debugging, tracking, and post-crash analysis. I have a little library...
 * **Interest:** @statonjr
+
+<a name="tupelo"/>
+## Tupelo - Making Clojure & Datomic Even Sweeter
+
+* **Hosted by:** @cloojurecat
+* **Description:** Have you ever wanted to do something simple but clojure.core doesn’t support it? Or, maybe you are wishing for an enhanced version of a standard function. The goal of Tupelo is to add support for these convenience features.  Have you ever wanted to jump into using Datomic but wished for a simpler starting point? If so, then Tupelo Datomic is for you! The goal of Tupelo Datomic is to automate all of the detail that rarely changes or is needed when dealing with Datomic, making your job simpler.
+* **Interest:**  
+

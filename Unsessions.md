@@ -23,7 +23,7 @@ Please copy this template for adding suggestions:
 
 ## The Untangled Web Framework
 
-* **Hosted by:** @tony.kay (Clojurian's slack, not twitter)
+* **Hosted by:** @web_untangled (Tony Kay)
 * **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://github.com/untangled-web/untangled
 * **Interest:**
 

@@ -18,6 +18,6 @@ Please copy this template for adding suggestions:
 ## Angular->CLJS
 
 * **Hosted by:** @natewildermuth
-* **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group in April. Slides: http://slides.com/wildermuthn/angular-to-cljs
+* **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group last Feb. Slides: http://slides.com/wildermuthn/angular-to-cljs
 * **Interest:**
 

@@ -40,5 +40,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @cloojurecat
 * **Description:** Have you ever wanted to do something simple but clojure.core doesn’t support it? Or, maybe you are wishing for an enhanced version of a standard function. The goal of Tupelo is to add support for these convenience features.  Have you ever wanted to jump into using Datomic but wished for a simpler starting point? If so, then Tupelo Datomic is for you! The goal of Tupelo Datomic is to automate all of the detail that rarely changes or is needed when dealing with Datomic, making your job simpler.
+    * https://github.com/cloojure/tupelo
+    * https://github.com/cloojure/tupelo-datomic
 * **Interest:**  
 

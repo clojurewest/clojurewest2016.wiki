@@ -26,3 +26,11 @@ Please copy this template for adding suggestions:
 * **Hosted by:** @tony.kay (Clojurian's slack, not twitter)
 * **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://github.com/untangled-web/untangled
 * **Interest:**
+
+
+<a name="statecharts"/>
+## Template
+
+* **Hosted by:** @nodename
+* **Description:** Statecharts! The control layer of your app may reach a point where its expression in code becomes tangled in flags and conditionals. As Clojuristes we know that functions are good but data is greater. Statecharts extend the notion of finite-state machines with abstraction, concurrency, and communication to facilitate a legible pure-data, declarative, executable specification of events and their handlers that can accompany you through all phases of development, from design through debugging, tracking, and post-crash analysis. I have a little library...
+* **Interest:**

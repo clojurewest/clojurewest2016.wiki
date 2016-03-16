@@ -10,6 +10,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Lunch Spots
 * Coffee
 * Beer & Drinks 
+  - [Cloudburst Brewing](http://cloudburstbrew.com/). A fairly new place very close by run by one of the former Elysian brewers. A must-stop taproom for beer lovers.
 * Brunch
 * Dinner Spots
 * Fancy Dinner Spots
@@ -24,5 +25,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 
 ### Touristy Stuff
 * Space Needle
+* Olympic Sculpture Park. A short walk northwest along Elliott Bay.
+* Pike Place Market. It'll be shoulder season so it won't be too crowded yet.
 
 ### Interesting Neighborhoods

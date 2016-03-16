@@ -27,5 +27,6 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Space Needle
 * Olympic Sculpture Park. A short walk northwest along Elliott Bay.
 * Pike Place Market. It'll be shoulder season so it won't be too crowded yet.
+* [Experience Music Project](http://www.empmuseum.org/) - bills itself "EMP is a leading-edge nonprofit museum, dedicated to the ideas and risk-taking that fuel contemporary popular culture. " Paul Allen's (very well funded) labour of love / shrine to pop culture.
 
 ### Interesting Neighborhoods

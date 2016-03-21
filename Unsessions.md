@@ -44,3 +44,11 @@ Please copy this template for adding suggestions:
     * https://github.com/cloojure/tupelo-datomic
 * **Interest:** @OrthoNormalRuss
 
+<a name="cider"/>
+## Debugging with CIDER
+
+* **Hosted by:** @bbatsov
+* **Description:** I'll demonstrate various approaches and tools to debug a Clojure application using CIDER.
+Depending on what the audience would like to see I might demo other CIDER functionality as well (e.g. new features from the upcoming CIDER 0.12). It will be fun! :-)
+* **Interest:**
+

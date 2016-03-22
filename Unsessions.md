@@ -25,8 +25,8 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @untangledfw (Tony Kay)
 * **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://youtu.be/CoMyszwN50g
-* **Interest:**
-
+* **Interest:** 
+@ivarv
 
 <a name="statecharts"/>
 ## StateCharts
@@ -51,4 +51,4 @@ Please copy this template for adding suggestions:
 * **Description:** I'll demonstrate various approaches and tools to debug a Clojure application using CIDER.
 Depending on what the audience would like to see I might demo other CIDER functionality as well (e.g. new features from the upcoming CIDER 0.12). It will be fun! :-)
 * **Interest:**
-@base698 @ReneFroger @xiongtx @jcsims
+@base698 @ReneFroger @xiongtx @jcsims @ivarv

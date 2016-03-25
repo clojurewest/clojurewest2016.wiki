@@ -14,6 +14,13 @@ Please copy this template for adding suggestions:
 * **Description:** Say useful things here
 * **Interest:** leave this blank for people to add their support 
 
+<a name="clojurebridge"/>
+## ClojureBridge
+
+* **Hosted by:** @kf
+* **Description:** TBD
+* **Interest:**
+
 <a name="angular-to-reagent"/>
 ## Angular to Reagent
 

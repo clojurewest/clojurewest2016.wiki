@@ -78,5 +78,5 @@ is executed in real time. [Dynamic Object Language Labs](http://dollabs.com/)
 uses PAMELA to support automated reasoning about systems, to plan for
 mission implementations, to dispatch the resulting plans,
 and to diagnose and track model state at run time.
-* **Interest:**
+* **Interest:** @DCerys
 

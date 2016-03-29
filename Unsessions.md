@@ -19,7 +19,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @kf
 * **Description:** TBD
-* **Interest:**
+* **Interest:** @tmarble
 
 <a name="angular-to-reagent"/>
 ## Angular to Reagent
@@ -59,3 +59,24 @@ Please copy this template for adding suggestions:
 Depending on what the audience would like to see I might demo other CIDER functionality as well (e.g. new features from the upcoming CIDER 0.12). It will be fun! :-)
 * **Interest:**
 @base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton
+
+<a name="pamela"/>
+## Visualizing PAMELA temporal planning graphs
+
+* **Hosted by:** @tmarble @DrPaulRobertson
+* **Description:** We'll introduce PAMELA (Probabalistic Advanced Modeling
+and Execution Learning Architecture) which is a new declarative language
+and framework for process modeling. We'll also give a live demo of PLANVIZ - 
+the PAMELA visualization tool to visualize Temporal Planning Networks (TPNs) and
+Hierarchical Task Networks (HTNs). PLANVIZ is written in ClojureScript and based on
+[om.next][https://github.com/omcljs/om/wiki/Quick-Start-%28om.next%29]
+and leverages [schema][https://github.com/plumatic/schema]) to
+read TPNs and HTNs in EDN or JSON and render them as interactive, resolution independent SVG graphs.
+Multiple users can collaboratively view the same perspective
+of graph and even watch progress as the temporal plan
+is executed in real time. [Dynamic Object Language Labs][http://dollabs.com/]
+uses PAMELA to support automated reasoning about systems, to plan for
+mission implementations, to dispatch the resulting plans,
+and to diagnose and track model state at run time.
+* **Interest:**
+

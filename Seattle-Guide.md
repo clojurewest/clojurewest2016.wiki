@@ -16,6 +16,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Dinner Spots
 * Fancy Dinner Spots
 * Sweet things (Ice cream, donuts, cupcakes)
+  - [Top Pot Doughnuts](http://www.toppotdoughnuts.com/).  Hand-forged doughnuts.
 * Nightlife
 * Seattle Staples
 * Grocery

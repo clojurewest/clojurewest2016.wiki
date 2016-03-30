@@ -19,7 +19,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @kf
 * **Description:** TBD
-* **Interest:** @tmarble @fogus
+* **Interest:** @tmarble @yfogus
 
 <a name="angular-to-reagent"/>
 ## Angular to Reagent
@@ -84,4 +84,4 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @ztellman
 * **Description:** This will *not* be a presentation, just a free-form discussion of the topics covered in the first chapter of [Elements of Clojure](http://elementsofclojure.com/).  Attendees aren't required to have read the chapter, but it will probably help.
-* **Interest:** @jcsims @OrthoNormalRuss
+* **Interest:** @jcsims @OrthoNormalRuss @fogus

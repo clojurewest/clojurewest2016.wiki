@@ -10,6 +10,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Lunch Spots
 * Coffee
   - [Cafe D'arte](http://www.caffedarte.com/).  Italian-style espresso.
+  - [Cafe Ladro](http://www.caffeladro.com/).
   - [Uptown Espresso](http://www.velvetfoam.com/).
 * Beer & Drinks 
   - [Cloudburst Brewing](http://cloudburstbrew.com/). A fairly new place very close by run by one of the former Elysian brewers. A must-stop taproom for beer lovers.

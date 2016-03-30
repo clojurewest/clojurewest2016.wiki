@@ -23,8 +23,10 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
  - [Serious Pie](http://seriouspieseattle.com/). Pizza. Also they have a location on Westlake that has tasty biscuits! Good for lunch or dinner.
  - [Umi](http://www.umisakehouse.com/).  Sushi.
 * Fancy Dinner Spots
+ - [Dahlia Lounge](http://www.dahlialounge.com/).  A Tom Douglas restaurant.
 * Sweet things (Ice cream, donuts, cupcakes)
   - [Top Pot Doughnuts](http://www.toppotdoughnuts.com/).  Hand-forged doughnuts.
+  - [Dahlia Bakery](http://tomdouglas.com/?page=dahlia-bakery).  Do try the coconut cream pie.
 * Nightlife
   - [The Crocodile](http://www.thecrocodile.com/)
 * Seattle Staples

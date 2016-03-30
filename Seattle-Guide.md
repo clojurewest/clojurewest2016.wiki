@@ -36,6 +36,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
  - [Araya's Place](http://www.arayasplace.com/). Vegan Thai.
 * Seafood
 * Mexican
+ - [Mama's Mexican Kitchen](http://www.mamas.com/index.php)
 * Indian
 
 ### Touristy Stuff

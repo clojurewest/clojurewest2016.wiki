@@ -85,3 +85,10 @@ and to diagnose and track model state at run time.
 * **Hosted by:** @ztellman
 * **Description:** This will *not* be a presentation, just a free-form discussion of the topics covered in the first chapter of [Elements of Clojure](http://elementsofclojure.com/).  Attendees aren't required to have read the chapter, but it will probably help.
 * **Interest:** @jcsims @OrthoNormalRuss @fogus
+
+<a name="barcalounger-clojurescript"/>
+## Barcalounger ClojureScript
+
+* **Hosted by:** @spinningtopsofdoom (Peter Schuck)
+* **Description:** I'll show how to make your ClojureScript development environment comfortable and relaxing. Topics will include: minimal steps to get a repl setup, building repls without plugins, intergration with editors, and ClojureScript build options. You can see the talk here [Barcalunger ClojureScript](https://github.com/spinningtopsofdoom/cljs-start) 
+* **Interest:**

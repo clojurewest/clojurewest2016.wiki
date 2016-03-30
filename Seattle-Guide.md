@@ -17,6 +17,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
   - [Cloudburst Brewing](http://cloudburstbrew.com/). A fairly new place very close by run by one of the former Elysian brewers. A must-stop taproom for beer lovers.
   - [Owl N' Thistle](http://www.owlnthistle.com/).  Irish pub with a fine selection of brews.
 * Brunch
+ - [Portage Bay Cafe](http://www.portagebaycafe.com/). There are a few locations, the closest is in SLU. 
 * Dinner Spots
  - [Serious Pie](http://seriouspieseattle.com/). Pizza. Also they have a location on Westlake that has tasty biscuits! Good for lunch or dinner.
 * Fancy Dinner Spots

@@ -28,6 +28,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
  - [Uwajimaya](http://www.uwajimaya.com/). Specialty Asian grocery store. A bit further away, but good if you are looking for something special.
  - [Whole Foods](https://www.google.com/maps/place/Whole+Foods+Market/@47.6145091,-122.3433245,15.09z/data=!4m12!1m9!2m8!1swhole+foods!3m6!1swhole+foods!2sSeattle+Marriott+Waterfront,+2100+Alaskan+Way,+Seattle,+WA+98121!3s0x5490155299c208e9:0xb122e8d8133186ea!4m2!1d-122.3466438!2d47.6107219!3m1!1s0x0000000000000000:0xb904bf9ebbd7dbba).
 * Vegetarian/Vegan
+ - [Mighty-O Donuts](http://www.mightyo.com/). Top Pot may be my first choice for donuts, but Mighty-O is pretty good too. They are vegan.
 * Seafood
 * Mexican
 * Indian

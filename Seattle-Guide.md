@@ -8,6 +8,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 
 ### Food & Drink (feel free to add your own categories!)
 * Lunch Spots
+  - ['Ohana](http://www.umisakehouse.com/).  Hawaiian cuisine.  Does sushi as well.  Recommend the Loco Moco.
 * Coffee
   - [Cafe D'arte](http://www.caffedarte.com/).  Italian-style espresso.
   - [Cafe Ladro](http://www.caffeladro.com/).

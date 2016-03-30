@@ -20,6 +20,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
  - [Portage Bay Cafe](http://www.portagebaycafe.com/). There are a few locations, the closest is in SLU. 
 * Dinner Spots
  - [Serious Pie](http://seriouspieseattle.com/). Pizza. Also they have a location on Westlake that has tasty biscuits! Good for lunch or dinner.
+ - [Umi](http://www.umisakehouse.com/).  Sushi.
 * Fancy Dinner Spots
 * Sweet things (Ice cream, donuts, cupcakes)
   - [Top Pot Doughnuts](http://www.toppotdoughnuts.com/).  Hand-forged doughnuts.

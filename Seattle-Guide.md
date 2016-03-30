@@ -18,6 +18,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
   - [Owl N' Thistle](http://www.owlnthistle.com/).  Irish pub with a fine selection of brews.
 * Brunch
 * Dinner Spots
+ - [Serious Pie](http://seriouspieseattle.com/). Pizza. Also they have a location on Westlake that has tasty biscuits! Good for lunch or dinner.
 * Fancy Dinner Spots
 * Sweet things (Ice cream, donuts, cupcakes)
   - [Top Pot Doughnuts](http://www.toppotdoughnuts.com/).  Hand-forged doughnuts.

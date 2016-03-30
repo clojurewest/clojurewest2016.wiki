@@ -17,6 +17,8 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Beer & Drinks 
   - [Cloudburst Brewing](http://cloudburstbrew.com/). A fairly new place very close by run by one of the former Elysian brewers. A must-stop taproom for beer lovers.
   - [Owl N' Thistle](http://www.owlnthistle.com/).  Irish pub with a fine selection of brews.
+  - [Radiator Whiskey](http://radiatorwhiskey.com/).  Amazing Whiskey menu but commonly over-crowded.  Located at Pike Place Market.
+  - [Zig Zag Cafe](http://zigzagseattle.com/).  Good Whiskey menu.  Less crowded + better service than Radiator Whiskey.  Also located at Pike Place Market.
 * Brunch
  - [Portage Bay Cafe](http://www.portagebaycafe.com/). There are a few locations, the closest is in SLU. 
 * Dinner Spots

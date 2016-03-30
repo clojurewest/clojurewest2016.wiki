@@ -26,6 +26,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Sweet things (Ice cream, donuts, cupcakes)
   - [Top Pot Doughnuts](http://www.toppotdoughnuts.com/).  Hand-forged doughnuts.
 * Nightlife
+  - [The Crocodile](http://www.thecrocodile.com/)
 * Seattle Staples
 * Grocery
  - [Metropolitan Market](http://metropolitan-market.com/). Nice grocery store, sort of close to the conference.

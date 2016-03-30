@@ -9,6 +9,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 ### Food & Drink (feel free to add your own categories!)
 * Lunch Spots
 * Coffee
+  - [Uptown Espresso](http://www.velvetfoam.com/).
 * Beer & Drinks 
   - [Cloudburst Brewing](http://cloudburstbrew.com/). A fairly new place very close by run by one of the former Elysian brewers. A must-stop taproom for beer lovers.
   - [Owl N' Thistle](http://www.owlnthistle.com/).  Irish pub with a fine selection of brews.

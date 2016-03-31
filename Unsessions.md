@@ -40,7 +40,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @nodename
 * **Description:** Statecharts! The control layer of your app may reach a point where its expression in code becomes tangled in flags and conditionals. As Clojuristes we know that functions are good but data is greater. Statecharts extend the notion of finite-state machines with abstraction, concurrency, and communication to facilitate a legible pure-data, declarative, executable specification of events and their handlers that can accompany you through all phases of development, from design through debugging, tracking, and post-crash analysis. I have a little library...
-* **Interest:** @statonjr
+* **Interest:** @statonjr @jhund
 
 <a name="tupelo"/>
 ## Tupelo - Making Clojure & Datomic Even Sweeter

@@ -32,6 +32,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
   - [Dahlia Bakery](http://tomdouglas.com/?page=dahlia-bakery).  Do try the coconut cream pie.
 * Nightlife
   - [The Crocodile](http://www.thecrocodile.com/)
+  - [Unexpected Productions](http://www.unexpectedproductions.org/calendar) Improv comedy in Pike Place Market
 * Seattle Staples
 * Grocery
  - [Metropolitan Market](http://metropolitan-market.com/). Nice grocery store, sort of close to the conference.
@@ -56,5 +57,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Pike Place Market. It'll be shoulder season so it won't be too crowded yet.
 * [Experience Music Project](http://www.empmuseum.org/) - bills itself "EMP is a leading-edge nonprofit museum, dedicated to the ideas and risk-taking that fuel contemporary popular culture. " Paul Allen's (very well funded) labour of love / shrine to pop culture.
 * [Seattle Art Museum](http://www.seattleartmuseum.org/)
+* [Seattle Underground Tour](http://www.undergroundtour.com/)
+* Seattle Aquarium (on the waterfront)
 
 ### Interesting Neighborhoods

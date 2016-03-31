@@ -14,6 +14,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
   - [Cafe Ladro](http://www.caffeladro.com/).
   - [Cherry Street Coffee House](http://cherryst.com/).
   - [Uptown Espresso](http://www.velvetfoam.com/).
+  - [The original Starbucks](http://www.starbucks.com/store/11676/us/pike-place/1912-pike-place-seattle-wa-981011013). In Pike's Place market, a major tourist destination near the convention hotel.
 * Beer & Drinks 
   - [Cloudburst Brewing](http://cloudburstbrew.com/). A fairly new place very close by run by one of the former Elysian brewers. A must-stop taproom for beer lovers.
   - [Owl N' Thistle](http://www.owlnthistle.com/).  Irish pub with a fine selection of brews.

@@ -40,6 +40,8 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
  - [Mighty-O Donuts](http://www.mightyo.com/). Top Pot may be my first choice for donuts, but Mighty-O is pretty good too. They are vegan.
  - [Araya's Place](http://www.arayasplace.com/). Vegan Thai.
 * Seafood
+ - [Elliot's Oyster House](http://www.elliottsoysterhouse.com/) - Great Oysters.  On Pier 56.
+ - [Anthony's](https://www.anthonys.com/restaurants/detail/anthonys-pier-66) - Amazing seafood with a beautiful view, a very short walk from the conference.  On Pier 66. 
 * Mexican
  - [Mama's Mexican Kitchen](http://www.mamas.com/index.php)
 * Indian

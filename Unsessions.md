@@ -26,7 +26,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @natewildermuth
 * **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group last Feb. Recording: http://livestream.com/intentmedia/events/4832631, Slides: http://slides.com/wildermuthn/angular-to-cljs
-* **Interest:** @seancorfield
+* **Interest:** @seancorfield @lburton
 
 ## <a name="untangled"></a> The Untangled Web Framework
 
@@ -98,14 +98,14 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @jambarree (James Baker)
 * **Description:** And now, for something completely non-technical: Small or startup teams usually have great cultural characteristics: united, helpful, collaborative, sacrificial, open, respectful, empowering.  But as a team or company grows, growth brings many dangers.  We all have human cognitive biases that can tilt us towards fear, distrust, tribalism, defensiveness, competition, selfishness.  How can a development team keep and cultivate a social fabric of trust and teamwork as it assimilates more and more people who won't personally know each other?  I have a 30-min talk available on this need and some particular values and practices we've embraced at Tableau as we've grown our engineering team from 10 people to 800+ over the last nine year.  Even more, though, the intent of this session is to share and hear what has and is working for various teams with various cultural environments, from values to agreements to practices to habits, so that we can all go back help our own teams be and stay great places to work.
-* **Interest:** @bbatsov @jarredlhumphrey @arichiardi
+* **Interest:** @bbatsov @jarredlhumphrey @arichiardi @lburton
 
 <a name="simple-data-processing"/>
 ## Keeping Simple Things Simple in Data Processing
 
 * **Hosted by:** @elangoc
 * **Description:** What Clojure calls “data-oriented programming” should not be underestimated by those who value simplicity.  This talk will give various examples of real-world (distributed) data processing in which Clojure shines in ways that are hard to achieve in other languages.  Examples will touch upon several technologies, but not limited to: Spark, thread pools, Avro, JSON, Protobuf, generators, JDBC.  By the end, it should become apparent that using a language as thoroughly well-designed around simplicity as Clojure leads to more productivity and satisfaction in the long run.
-* **Interest:** @OrthoNormalRuss
+* **Interest:** @OrthoNormalRuss @lburton
 
 <a name="Games"/>
 ## Games!

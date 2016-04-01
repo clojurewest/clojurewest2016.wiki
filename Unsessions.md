@@ -40,7 +40,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @nodename
 * **Description:** Statecharts! The control layer of your app may reach a point where its expression in code becomes tangled in flags and conditionals. As Clojuristes we know that functions are good but data is greater. Statecharts extend the notion of finite-state machines with abstraction, concurrency, and communication to facilitate a legible pure-data, declarative, executable specification of events and their handlers that can accompany you through all phases of development, from design through debugging, tracking, and post-crash analysis. I have a little library...
-* **Interest:** @statonjr @jhund
+* **Interest:** @statonjr @jhund @standyck
 
 <a name="tupelo"/>
 ## Tupelo - Making Clojure & Datomic Even Sweeter
@@ -58,7 +58,7 @@ Please copy this template for adding suggestions:
 * **Description:** I'll demonstrate various approaches and tools to debug a Clojure application using CIDER.
 Depending on what the audience would like to see I might demo other CIDER functionality as well (e.g. new features from the upcoming CIDER 0.12). It will be fun! :-)
 * **Interest:**
-@base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton @DavidYKay @arcdrag @jarredlhumphrey @jhund
+@base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton @DavidYKay @arcdrag @jarredlhumphrey @jhund @standyck
 
 <a name="pamela"/>
 ## Visualizing PAMELA temporal planning graphs
@@ -91,7 +91,7 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @spinningtopsofdoom (Peter Schuck)
 * **Description:** I'll show how to make your ClojureScript development environment comfortable and relaxing. Topics will include: minimal steps to get a repl setup, building repls without plugins, intergration with editors, and ClojureScript build options. You can see the talk here [Barcalunger ClojureScript](https://github.com/spinningtopsofdoom/cljs-start) 
-* **Interest:**
+* **Interest:** @standyck
 
 <a name="scaling-culture"/>
 ## Scaling Startup Culture to Large Development Teams

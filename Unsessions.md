@@ -78,7 +78,7 @@ is executed in real time. [Dynamic Object Language Labs](http://dollabs.com/)
 uses PAMELA to support automated reasoning about systems, to plan for
 mission implementations, to dispatch the resulting plans,
 and to diagnose and track model state at run time.
-* **Interest:** @DCerys @manghwani @DavidYKay
+* **Interest:** @DCerys @manghwani @DavidYKay @arichiardi
 
 ## Elements of Clojure
 
@@ -98,7 +98,7 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @jambarree (James Baker)
 * **Description:** And now, for something completely non-technical: Small or startup teams usually have great cultural characteristics: united, helpful, collaborative, sacrificial, open, respectful, empowering.  But as a team or company grows, growth brings many dangers.  We all have human cognitive biases that can tilt us towards fear, distrust, tribalism, defensiveness, competition, selfishness.  How can a development team keep and cultivate a social fabric of trust and teamwork as it assimilates more and more people who won't personally know each other?  I have a 30-min talk available on this need and some particular values and practices we've embraced at Tableau as we've grown our engineering team from 10 people to 800+ over the last nine year.  Even more, though, the intent of this session is to share and hear what has and is working for various teams with various cultural environments, from values to agreements to practices to habits, so that we can all go back help our own teams be and stay great places to work.
-* **Interest:** @bbatsov @jarredlhumphrey
+* **Interest:** @bbatsov @jarredlhumphrey @arichiardi
 
 <a name="simple-data-processing"/>
 ## Keeping Simple Things Simple in Data Processing

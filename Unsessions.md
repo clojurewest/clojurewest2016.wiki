@@ -19,7 +19,7 @@ Please copy this template for adding suggestions:
 
 * **Hosted by:** @kf
 * **Description:** TBD
-* **Interest:** @tmarble @yfogus
+* **Interest:** @tmarble @yfogus @elangoc
 
 <a name="angular-to-reagent"/>
 ## Angular to Reagent

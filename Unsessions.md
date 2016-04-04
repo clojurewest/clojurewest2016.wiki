@@ -2,17 +2,20 @@ This wiki page is for suggestions for Clojure/West 2016 "Unsessions". Unsessions
 
 * When: Friday April 15th, 7:30-10:30 pm (1 hour slots)
 * Where: Seattle Marriott Waterfront
-* Equipment: A projector and screen will be available in most rooms - we will finalize this as we get closer
+* Equipment: A projector and screen will be available in the Ballrooms, but not in Harbor or Seaport
 
-Please copy this template for adding suggestions:
+Schedule: 
 
----
-<a name="anchor"/>
-## Template
+Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
 
-* **Hosted by:** @twitter
-* **Description:** Say useful things here
-* **Interest:** leave this blank for people to add their support 
+| Time | Ballroom D | Ballroom ABC | Ballroom EFG | Harbor (no a/v) | Seaport (no a/v) |
+|--:|:--:|:--:|:--:|:--:|:--:|
+|7:30 pm| [The Untangled Web Framework](#untangled) | [Scaling Startup Culture to Large Development Teams](#scaling-clojure) | 7:30-8:00 [Tupelo - Making Clojure & Datomic Even Sweeter](#tupelo)<br/> 8:00-8:30 [Barcalounger ClojureScript](#barcalounger) | [ClojureBridge](#clojurebridge) | [Games!](#games) |
+|8:30 pm| [Debugging with CIDER](#cider) | [Visualizing PAMELA temporal planning graphs](#pamela) | [StateCharts](#statecharts) | [Games!](#games) | [Games!](#games) |
+|9:30 pm| [Elements of Clojure](#elements) | [Angular to Reagent](#angular-to-reagent) | [Keeping Simple Things Simple in Data Processing](#simple-data-processing) | [Games!](#games) | [Games!](#games) |
+
+
+***
 
 <a name="clojurebridge"/>
 ## ClojureBridge
@@ -28,7 +31,8 @@ Please copy this template for adding suggestions:
 * **Description:** Experience report of porting our Angular app to Reagent, with a focus on reducing complexity. Gave this talk to NY Clojure meetup group last Feb. Recording: http://livestream.com/intentmedia/events/4832631, Slides: http://slides.com/wildermuthn/angular-to-cljs
 * **Interest:** @seancorfield @lburton @copperlight
 
-## <a name="untangled"></a> The Untangled Web Framework
+<a name="untangled"/>
+## The Untangled Web Framework
 
 * **Hosted by:** @untangledfw (Tony Kay)
 * **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://youtu.be/CoMyszwN50g
@@ -80,13 +84,14 @@ mission implementations, to dispatch the resulting plans,
 and to diagnose and track model state at run time.
 * **Interest:** @DCerys @manghwani @DavidYKay @arichiardi
 
+<a name="elements"/>
 ## Elements of Clojure
 
 * **Hosted by:** @ztellman
 * **Description:** This will *not* be a presentation, just a free-form discussion of the topics covered in the first chapter of [Elements of Clojure](http://elementsofclojure.com/).  Attendees aren't required to have read the chapter, but it will probably help.
 * **Interest:** @jcsims @OrthoNormalRuss @fogus @arcdrag @bbatsov @jarredlhumphrey @brianru @jordanwnolan @seancorfield
 
-<a name="barcalounger-clojurescript"/>
+<a name="barcalounger"/>
 ## Barcalounger ClojureScript
 
 * **Hosted by:** @spinningtopsofdoom (Peter Schuck)
@@ -107,7 +112,7 @@ and to diagnose and track model state at run time.
 * **Description:** What Clojure calls “data-oriented programming” should not be underestimated by those who value simplicity.  This talk will give various examples of real-world (distributed) data processing in which Clojure shines in ways that are hard to achieve in other languages.  Examples will touch upon several technologies, but not limited to: Spark, thread pools, Avro, JSON, Protobuf, generators, JDBC.  By the end, it should become apparent that using a language as thoroughly well-designed around simplicity as Clojure leads to more productivity and satisfaction in the long run.
 * **Interest:** @OrthoNormalRuss @lburton
 
-<a name="Games"/>
+<a name="games"/>
 ## Games!
 
 * **Hosted by:** @lynngrogan 

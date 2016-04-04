@@ -4,9 +4,9 @@ This wiki page is for suggestions for Clojure/West 2016 "Unsessions". Unsessions
 * Where: Seattle Marriott Waterfront
 * Equipment: A projector and screen will be available in the Ballrooms, but not in Harbor or Seaport
 
-Schedule: 
+## Schedule
 
-Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com):
+PLEASE DO NOT CHANGE - email events@cognitect.com
 
 | Time | Ballroom D | Ballroom ABC | Ballroom EFG | Harbor (no a/v) | Seaport (no a/v) |
 |--:|:--:|:--:|:--:|:--:|:--:|

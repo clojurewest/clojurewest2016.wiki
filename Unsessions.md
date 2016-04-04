@@ -22,7 +22,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** @kf
 * **Description:** TBD
-* **Interest:** @tmarble @yfogus @elangoc
+* **Interest:** @tmarble @yfogus @elangoc @postpunkjustin
 
 <a name="angular-to-reagent"/>
 ## Angular to Reagent
@@ -89,7 +89,7 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @ztellman
 * **Description:** This will *not* be a presentation, just a free-form discussion of the topics covered in the first chapter of [Elements of Clojure](http://elementsofclojure.com/).  Attendees aren't required to have read the chapter, but it will probably help.
-* **Interest:** @jcsims @OrthoNormalRuss @fogus @arcdrag @bbatsov @jarredlhumphrey @brianru @jordanwnolan @seancorfield
+* **Interest:** @jcsims @OrthoNormalRuss @fogus @arcdrag @bbatsov @jarredlhumphrey @brianru @jordanwnolan @seancorfield @postpunkjustin
 
 <a name="barcalounger"/>
 ## Barcalounger ClojureScript
@@ -103,7 +103,7 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @jambarree (James Baker)
 * **Description:** And now, for something completely non-technical: Small or startup teams usually have great cultural characteristics: united, helpful, collaborative, sacrificial, open, respectful, empowering.  But as a team or company grows, growth brings many dangers.  We all have human cognitive biases that can tilt us towards fear, distrust, tribalism, defensiveness, competition, selfishness.  How can a development team keep and cultivate a social fabric of trust and teamwork as it assimilates more and more people who won't personally know each other?  I have a 30-min talk available on this need and some particular values and practices we've embraced at Tableau as we've grown our engineering team from 10 people to 800+ over the last nine year.  Even more, though, the intent of this session is to share and hear what has and is working for various teams with various cultural environments, from values to agreements to practices to habits, so that we can all go back help our own teams be and stay great places to work.
-* **Interest:** @bbatsov @jarredlhumphrey @arichiardi @lburton @jcsims
+* **Interest:** @bbatsov @jarredlhumphrey @arichiardi @lburton @jcsims @postpunkjustin
 
 <a name="simple-data-processing"/>
 ## Keeping Simple Things Simple in Data Processing

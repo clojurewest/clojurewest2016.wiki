@@ -37,7 +37,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 * **Hosted by:** @untangledfw (Tony Kay)
 * **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://youtu.be/CoMyszwN50g
 * **Interest:** 
-@ivarv @shaunlebron @nodename @mark_engelberg @jhund
+@ivarv @shaunlebron @nodename @mark_engelberg @jhund @samedhi
 
 <a name="statecharts"/>
 ## StateCharts
@@ -62,7 +62,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 * **Description:** I'll demonstrate various approaches and tools to debug a Clojure application using CIDER.
 Depending on what the audience would like to see I might demo other CIDER functionality as well (e.g. new features from the upcoming CIDER 0.12). It will be fun! :-)
 * **Interest:**
-@base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton @DavidYKay @arcdrag @jarredlhumphrey @jhund @standyck @jordanwnolan
+@base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton @DavidYKay @arcdrag @jarredlhumphrey @jhund @standyck @jordanwnolan @samedhi
 
 <a name="pamela"/>
 ## Visualizing PAMELA temporal planning graphs
@@ -110,7 +110,7 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @elangoc
 * **Description:** What Clojure calls “data-oriented programming” should not be underestimated by those who value simplicity.  This talk will give various examples of real-world (distributed) data processing in which Clojure shines in ways that are hard to achieve in other languages.  Examples will touch upon several technologies, but not limited to: Spark, thread pools, Avro, JSON, Protobuf, generators, JDBC.  By the end, it should become apparent that using a language as thoroughly well-designed around simplicity as Clojure leads to more productivity and satisfaction in the long run.
-* **Interest:** @OrthoNormalRuss @lburton @jhayes @danoyoung
+* **Interest:** @OrthoNormalRuss @lburton @jhayes @danoyoung @samedhi
 
 <a name="games"/>
 ## Games!

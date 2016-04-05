@@ -110,7 +110,7 @@ and to diagnose and track model state at run time.
 
 * **Hosted by:** @elangoc
 * **Description:** What Clojure calls “data-oriented programming” should not be underestimated by those who value simplicity.  This talk will give various examples of real-world (distributed) data processing in which Clojure shines in ways that are hard to achieve in other languages.  Examples will touch upon several technologies, but not limited to: Spark, thread pools, Avro, JSON, Protobuf, generators, JDBC.  By the end, it should become apparent that using a language as thoroughly well-designed around simplicity as Clojure leads to more productivity and satisfaction in the long run.
-* **Interest:** @OrthoNormalRuss @lburton @jhayes
+* **Interest:** @OrthoNormalRuss @lburton @jhayes @danoyoung
 
 <a name="games"/>
 ## Games!

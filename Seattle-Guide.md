@@ -59,5 +59,6 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * [Seattle Art Museum](http://www.seattleartmuseum.org/)
 * [Seattle Underground Tour](http://www.undergroundtour.com/)
 * Seattle Aquarium (on the waterfront)
+* [Living Computer Museum](http://www.livingcomputermuseum.org)
 
 ### Interesting Neighborhoods

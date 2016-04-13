@@ -62,7 +62,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 * **Description:** I'll demonstrate various approaches and tools to debug a Clojure application using CIDER.
 Depending on what the audience would like to see I might demo other CIDER functionality as well (e.g. new features from the upcoming CIDER 0.12). It will be fun! :-)
 * **Interest:**
-@base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton @DavidYKay @arcdrag @jarredlhumphrey @jhund @standyck @jordanwnolan @samedhi
+@base698 @ReneFroger @xiongtx @jcsims @ivarv @OrthoNormalRuss @dpsutton @DavidYKay @arcdrag @jarredlhumphrey @jhund @standyck @jordanwnolan @samedhi @rberger
 
 <a name="pamela"/>
 ## Visualizing PAMELA temporal planning graphs

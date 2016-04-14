@@ -12,7 +12,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 |--:|:--:|:--:|:--:|:--:|:--:|
 |7:30 pm| [The Untangled Web Framework](#untangled) | [Scaling Startup Culture to Large Development Teams](#scaling-culture) | 7:30-8:00 [Tupelo - Making Clojure & Datomic Even Sweeter](#tupelo)<br/> 8:00-8:30 [Barcalounger ClojureScript](#barcalounger) | [ClojureBridge](#clojurebridge) | [Games!](#games) |
 |8:30 pm| [Debugging with CIDER](#cider) | [Visualizing PAMELA temporal planning graphs](#pamela) | [StateCharts](#statecharts) | [Games!](#games) | [Games!](#games) |
-|9:30 pm| [Elements of Clojure](#elements) | [Angular to Reagent](#angular-to-reagent) | [Keeping Simple Things Simple in Data Processing](#simple-data-processing) | [Games!](#games) <br/>10pm - [M:TG draft!](https://github.com/clojurewest/clojurewest2016/wiki/Unsessions/_edit#magic-the-gathering---draft) | [Games!](#games) |
+|9:30 pm| [Elements of Clojure](#elements) | [Angular to Reagent](#angular-to-reagent) | [Keeping Simple Things Simple in Data Processing](#simple-data-processing) | [Games!](#games) <br/>10pm - [M:TG draft!](https://github.com/clojurewest/clojurewest2016/wiki/Unsessions#magic-the-gathering---draft) | [Games!](#games) |
 
 
 ***

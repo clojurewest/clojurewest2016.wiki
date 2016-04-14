@@ -20,11 +20,13 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
   - [Owl N' Thistle](http://www.owlnthistle.com/).  Irish pub with a fine selection of brews.
   - [Radiator Whiskey](http://radiatorwhiskey.com/).  Amazing Whiskey menu but commonly over-crowded.  Located at Pike Place Market.
   - [Zig Zag Cafe](http://zigzagseattle.com/).  Good Whiskey menu.  Less crowded + better service than Radiator Whiskey.  Also located at Pike Place Market.
+  - [Bathtub Gin & Co](http://bathtubginseattle.com/).  Quirky and tiny speakeasy. Great cocktails.
 * Brunch
  - [Portage Bay Cafe](http://www.portagebaycafe.com/). There are a few locations, the closest is in SLU. 
 * Dinner Spots
  - [Serious Pie](http://seriouspieseattle.com/). Pizza. Also they have a location on Westlake that has tasty biscuits! Good for lunch or dinner.
  - [Umi](http://www.umisakehouse.com/).  Sushi.
+ - [Shiro's](http://shiros.com/).  Sushi.
 * Fancy Dinner Spots
  - [Dahlia Lounge](http://www.dahlialounge.com/).  A Tom Douglas restaurant.
 * Sweet things (Ice cream, donuts, cupcakes)

@@ -22,7 +22,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** @kf
 * **Description:** TBD
-* **Interest:** @tmarble @yfogus @elangoc @postpunkjustin
+* **Interest:** @tmarble @yfogus @elangoc @postpunkjustin @meli
 
 <a name="angular-to-reagent"/>
 ## Angular to Reagent

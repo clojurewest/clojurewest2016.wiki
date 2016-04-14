@@ -118,3 +118,10 @@ and to diagnose and track model state at run time.
 * **Hosted by:** @lynngrogan 
 * **Description:** We'll have a room set aside for attendees to play games. We may host a Code Names tournament if there's interest. Please bring games if you have them! 
 * **Interest:** @davidchambers @copperlight
+
+<a name="magic"/>
+## Magic: The Gathering - Draft
+
+* **Hosted by:** @ivar 
+* **Description:** Join #magic on clojurewest2016.slack.com for more details. 
+* **Interest:**

@@ -29,6 +29,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
  - [Serious Pie](http://seriouspieseattle.com/). Pizza. Also they have a location on Westlake that has tasty biscuits! Good for lunch or dinner.
  - [Umi](http://www.umisakehouse.com/).  Sushi.
  - [Shiro's](http://shiros.com/).  Sushi.
+ - [Steelhead Diner](http://steelheaddiner.com) Great location in Pike Place Market with a wide variety in the menu.
 * Fancy Dinner Spots
  - [Dahlia Lounge](http://www.dahlialounge.com/).  A Tom Douglas restaurant.
 * Sweet things (Ice cream, donuts, cupcakes)

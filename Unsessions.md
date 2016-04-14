@@ -123,5 +123,5 @@ and to diagnose and track model state at run time.
 ## Magic: The Gathering - Draft
 
 * **Hosted by:** @ivar 
-* **Description:** Join #magic on clojurewest2016.slack.com for more details. 
+* **Description:** Aiming to start at 10pm on Friday night in the Harbor room. Join #magic on clojurewest2016.slack.com for more details. 
 * **Interest:**

@@ -23,6 +23,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
   - [Radiator Whiskey](http://radiatorwhiskey.com/).  Amazing Whiskey menu but commonly over-crowded.  Located at Pike Place Market.
   - [Zig Zag Cafe](http://zigzagseattle.com/).  Good Whiskey menu.  Less crowded + better service than Radiator Whiskey.  Also located at Pike Place Market.
   - [Bathtub Gin & Co](http://bathtubginseattle.com/).  Quirky and tiny speakeasy. Great cocktails.
+  - [Rachel's Ginger Beer (RGB)](http://rachelsgingerbeer.com/).
 * Brunch
  - [Portage Bay Cafe](http://www.portagebaycafe.com/). There are a few locations, the closest is in SLU. 
 * Dinner Spots

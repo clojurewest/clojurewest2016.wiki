@@ -37,7 +37,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 * **Hosted by:** @untangledfw (Tony Kay)
 * **Description:** An introduction to the Untangled Web Framework. A batteries-included web framework based upon Om Next. The framework includes everything you need to write a full-stack internationalized web app with all of the advantages of ClojureScript, Clojure, Om Next, Optional Datomic integration, Component-based web server, and much more. https://youtu.be/CoMyszwN50g
 * **Interest:** 
-@ivarv @shaunlebron @nodename @mark_engelberg @jhund @samedhi @rberger @dfuenzal
+@ivarv @shaunlebron @nodename @mark_engelberg @jhund @samedhi @rberger @dfuenzal @seanirby
 
 <a name="statecharts"/>
 ## StateCharts

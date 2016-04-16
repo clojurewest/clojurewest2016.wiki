@@ -39,6 +39,7 @@ Maps - [@lynngrogan](https://github.com/lynngrogan) will add suggestions to a Go
 * Nightlife
   - [The Crocodile](http://www.thecrocodile.com/)
   - [Unexpected Productions](http://www.unexpectedproductions.org/calendar) Improv comedy in Pike Place Market
+  - [Green Lake Star Party](http://www.seattleastro.org/events/363) - If the party at the ballroom isn't your speed and you are mobile, the Seattle Astronomical Society has their monthly outreach events Saturday night. It looks to be clear and you should get good views of Jupiter at least. They say only thing an astronomer likes more than looking through his/her telescope is getting someone else to look through his/her telescope. Starts at 8 and goes til 11.
 * Seattle Staples
 * Grocery
  - [Metropolitan Market](http://metropolitan-market.com/). Nice grocery store, sort of close to the conference.

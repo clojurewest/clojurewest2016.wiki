@@ -26,3 +26,4 @@ If you have an idea for a talk you would like to see someone give at [Clojure/we
 * [spec-tacular](https://github.com/SparkFund/spec-tacular), an open source DSL for interacting with Datomic, developed by [Spark Fund](https://www.sparkfund.co/) (1 interested)
 * Deploying Clojure - heroku, amazon elastic beanstalk, tomcat ? what to use and when (2 interested)
 * test.check - real life examples
+* [Spectrum](https://github.com/arohner/spectrum) A static "type" system built on clojure.spec 
